@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-CarPlay-App&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-CarPlay-App banner" />
+# MuseAi-CarPlay-App
+> MuseCarPlay — a native CarPlay scaffold for voice-first Muse conversations, nearby places, and reservations.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+</div>
+---
+
 # MuseCarPlay
 
 > A native CarPlay scaffold for voice-first Muse conversations, nearby places, and reservations—plus a static landing site you can run in seconds.
