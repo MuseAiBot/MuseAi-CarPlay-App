@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-CarPlay-App, please cite it as below."
+type: software
+title: MuseAi-CarPlay-App
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "MuseCarPlay — a native CarPlay scaffold for voice-first Muse conversations, nearby places, and reservations."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-CarPlay-App"
+url: "https://museaibot.github.io/MuseAi-CarPlay-App/"
+license: MIT
+keywords:
+  - automotive
+  - carplay
+  - fedpromptly
+  - html
+  - ios
+  - mobile
+  - muse-ai
+  - museai
