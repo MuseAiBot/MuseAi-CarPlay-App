@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-CarPlay-App&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-CarPlay-App banner" />
+
 # MuseAi-CarPlay-App
 ![CarPlay App hero banner](assets/hero.svg)
 > MuseCarPlay — a native CarPlay scaffold for voice-first Muse conversations, nearby places, and reservations.
@@ -141,7 +141,7 @@ MuseCarPlay is released under the [MIT License](LICENSE).
 
 Check out Muse, your personal AI agent. Redeem my code in Settings within 48 hours of joining and we'll both get 1 billion Muse tokens.
 
-**Code:** `5F2V31`  
+**Code:** `5F2V31`
 <https://muse.ai/join>
 
 **Manus AI invite code:** `G3ADN`
@@ -150,12 +150,12 @@ Join me on Teamily, the human-agent platform, where you and always-on agents get
 
 Redeem my code in Settings → Credits Center and you'll get 5 CREDITS right away.
 
-**Code:** `2U6Q8D`  
+**Code:** `2U6Q8D`
 <https://teamily.ai/i/2U6Q8D>
 
 ### Second Muse account
 
 Check out Muse, your personal AI agent. Redeem my code in Settings within 48 hours of joining and we'll both get 1 billion Muse tokens.
 
-**Code:** `0A0K7R`  
+**Code:** `0A0K7R`
 <https://muse.ai/join>
